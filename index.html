@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PHPTRAVELS travel booking software platform for agencies and OTAs, built with a modern Tailwind CSS interface."
+    />
+    <meta name="theme-color" content="#2563EB" />
+    <title>PHPTRAVELS | Travel Booking Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="bg-[#F8FAFC] text-zinc-950 antialiased">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-blue-950 focus:shadow-sm"
+    >
+      Skip to content
+    </a>
+
+    <header class="sticky top-0 z-40 border-b border-blue-950/10 bg-white/95 shadow-sm shadow-blue-950/5 backdrop-blur">
+      <nav class="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+        <a href="#" class="flex items-center gap-3" aria-label="PHPTRAVELS home">
+          <span class="grid size-10 place-items-center rounded-md bg-[#2563EB] text-base font-black text-white">PT</span>
+          <span class="leading-tight">
+            <span class="block text-base font-black tracking-normal text-zinc-950">PHPTRAVELS</span>
+            <span class="block text-xs font-semibold text-zinc-500">Travel Tech Partner</span>
+          </span>
+        </a>
+
+        <div class="hidden items-center gap-5 text-sm font-semibold text-zinc-700 lg:flex xl:gap-7">
+          <a class="inline-flex items-center gap-1 transition hover:text-[#2563EB]" href="#platform">
+            Product
+            <span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span>
+          </a>
+          <a class="inline-flex items-center gap-1 transition hover:text-[#2563EB]" href="#modules">
+            Features
+            <span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span>
+          </a>
+          <a class="inline-flex items-center gap-1 transition hover:text-[#2563EB]" href="#deployment">
+            Company
+            <span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span>
+          </a>
+          <a class="transition hover:text-[#2563EB]" href="#integrations">Blog</a>
+          <a class="transition hover:text-[#2563EB]" href="https://phptravels.com/demo/">Demo</a>
+          <a class="transition hover:text-[#2563EB]" href="#pricing">Pricing</a>
+        </div>
+
+        <div class="hidden items-center gap-2 lg:flex">
+          <a
+            href="tel:+923311442244"
+            class="inline-flex items-center gap-2 rounded-md border border-blue-100 bg-blue-50 px-3 py-2 text-sm font-bold text-[#2563EB] transition hover:border-blue-200 hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2"
+          >
+            <span class="material-symbols-outlined text-base" aria-hidden="true">support_agent</span>
+            Talk to Sales
+          </a>
+          <a
+            href="https://app.phptravels.com"
+            class="inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100 hover:text-zinc-950 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2"
+          >
+            <span class="material-symbols-outlined text-base" aria-hidden="true">login</span>
+            Login
+          </a>
+          <a
+            href="https://phptravels.com/demo/"
+            class="inline-flex items-center gap-2 rounded-md bg-[#2563EB] px-4 py-2 text-sm font-bold text-white shadow-sm shadow-blue-900/20 transition hover:bg-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2"
+          >
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            Download Deck
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="inline-flex size-10 items-center justify-center rounded-md border border-zinc-200 bg-white text-zinc-700 shadow-sm transition hover:bg-zinc-50 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2 lg:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          data-menu-button
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </nav>
+
+      <div class="hidden border-t border-zinc-200 bg-white px-4 py-4 lg:hidden" data-mobile-menu>
+        <div class="mx-auto grid max-w-7xl gap-3 text-sm font-semibold text-zinc-700">
+          <a class="rounded-md px-3 py-2 hover:bg-zinc-100 hover:text-[#2563EB]" href="#platform">Product</a>
+          <a class="rounded-md px-3 py-2 hover:bg-zinc-100 hover:text-[#2563EB]" href="#modules">Features</a>
+          <a class="rounded-md px-3 py-2 hover:bg-zinc-100 hover:text-[#2563EB]" href="#integrations">Blog</a>
+          <a class="rounded-md px-3 py-2 hover:bg-zinc-100 hover:text-[#2563EB]" href="#deployment">Company</a>
+          <a class="rounded-md px-3 py-2 hover:bg-zinc-100 hover:text-[#2563EB]" href="#pricing">Pricing</a>
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <a class="rounded-md border border-zinc-200 px-3 py-2 text-center font-bold" href="https://app.phptravels.com">Login</a>
+            <a class="inline-flex items-center justify-center gap-2 rounded-md bg-[#2563EB] px-3 py-2 text-center font-bold text-white" href="https://phptravels.com/demo/"><span class="material-symbols-outlined text-base" aria-hidden="true">play_circle</span> Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="relative isolate overflow-hidden bg-[#F8FAFF]">
+        <div class="absolute inset-x-0 bottom-0 -z-10 h-32 bg-white"></div>
+        <div class="absolute inset-x-0 top-0 -z-10 h-full bg-[linear-gradient(180deg,#F8FAFF_0%,#FFFFFF_92%)]"></div>
+        <div class="mx-auto grid min-h-[calc(100svh-11rem)] max-w-7xl items-start gap-10 px-4 py-10 sm:px-6 sm:py-16 lg:min-h-[min(760px,calc(100svh-7rem))] lg:grid-cols-[1fr_0.98fr] lg:items-center lg:px-8 lg:py-20">
+          <div class="max-w-3xl text-zinc-950">
+            <div class="mb-4 inline-flex items-center gap-2 rounded-md border border-[#2563EB]/20 bg-white px-3 py-2 text-xs font-black uppercase tracking-normal text-[#2563EB] shadow-sm shadow-blue-950/5 sm:mb-5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">verified</span>
+              4,800+ agencies live worldwide
+            </div>
+            <h1 class="max-w-4xl text-balanced text-4xl font-extrabold leading-[1.04] tracking-normal text-zinc-950 sm:text-[58px] lg:text-[64px]">
+              Travel Booking Software for
+              <span class="mt-2 inline-flex rounded-xl bg-blue-50 px-3 py-1.5 text-[#1D4ED8]">Agencies &amp; OTA&apos;s</span>
+            </h1>
+            <p class="mt-5 max-w-xl text-balanced text-base leading-7 text-zinc-700 sm:mt-6 sm:text-[17px] sm:leading-8">
+              Powerful travel booking software with 32+ API integrations, B2B &amp; B2C ready, white-label, 100% open-source and enterprise-grade security.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row">
+              <a
+                href="https://phptravels.com/demo/"
+                class="inline-flex items-center justify-center gap-2 rounded-md bg-[#2563EB] px-5 py-3 text-sm font-black text-white shadow-sm shadow-[#2563EB]/20 transition hover:bg-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2 focus:ring-offset-white"
+              >
+                Live Demo
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a
+                href="https://phptravels.com/pricing/"
+                class="inline-flex items-center justify-center gap-2 rounded-md border border-[#2563EB]/20 bg-white px-5 py-3 text-sm font-black text-[#2563EB] shadow-sm shadow-blue-950/5 transition hover:border-[#2563EB]/40 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-2 focus:ring-offset-white"
+              >
+                <span class="material-symbols-outlined text-base" aria-hidden="true">payments</span>
+                View Pricing
+              </a>
+            </div>
+
+            <dl class="mt-6 grid max-w-2xl grid-cols-2 gap-3 sm:mt-9 sm:grid-cols-4">
+              <div class="rounded-md border border-[#2563EB]/15 bg-white/80 p-3 shadow-sm shadow-blue-950/5 backdrop-blur sm:p-4">
+                <dt class="flex items-center gap-1.5 text-[11px] font-semibold text-zinc-500 sm:text-xs"><span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">hub</span> APIs</dt>
+                <dd class="mt-1 text-xl font-extrabold text-zinc-950 sm:text-2xl">32+</dd>
+              </div>
+              <div class="rounded-md border border-[#2563EB]/15 bg-white/80 p-3 shadow-sm shadow-blue-950/5 backdrop-blur sm:p-4">
+                <dt class="flex items-center gap-1.5 text-[11px] font-semibold text-zinc-500 sm:text-xs"><span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">business_center</span> Agencies</dt>
+                <dd class="mt-1 text-xl font-extrabold text-zinc-950 sm:text-2xl">4,800+</dd>
+              </div>
+              <div class="rounded-md border border-[#2563EB]/15 bg-white/80 p-3 shadow-sm shadow-blue-950/5 backdrop-blur sm:p-4">
+                <dt class="flex items-center gap-1.5 text-[11px] font-semibold text-zinc-500 sm:text-xs"><span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">event_available</span> Bookings</dt>
+                <dd class="mt-1 text-xl font-extrabold text-zinc-950 sm:text-2xl">5M+</dd>
+              </div>
+              <div class="rounded-md border border-[#2563EB]/15 bg-white/80 p-3 shadow-sm shadow-blue-950/5 backdrop-blur sm:p-4">
+                <dt class="flex items-center gap-1.5 text-[11px] font-semibold text-zinc-500 sm:text-xs"><span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">monitoring</span> Uptime</dt>
+                <dd class="mt-1 text-xl font-extrabold text-zinc-950 sm:text-2xl">99.9%</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hidden lg:block">
+            <div class="rounded-lg border border-[#2563EB]/15 bg-white p-3 shadow-sm shadow-blue-950/20">
+              <div class="flex items-center justify-between border-b border-zinc-200 px-2 pb-3">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-normal text-[#2563EB]">PHPTRAVELS dashboard</p>
+                  <p class="text-sm font-black text-zinc-950">Today&apos;s travel operations</p>
+                </div>
+                <span class="rounded-md bg-blue-50 px-3 py-1 text-xs font-black text-[#2563EB]">Live</span>
+              </div>
+
+              <div class="grid grid-cols-4 gap-2 border-b border-zinc-200 py-3 text-center text-xs font-black text-zinc-600">
+                <span class="inline-flex items-center justify-center gap-1 rounded-md bg-[#2563EB] px-2 py-2 text-white"><span class="material-symbols-outlined text-base" aria-hidden="true">flight</span>Flights</span>
+                <span class="inline-flex items-center justify-center gap-1 rounded-md bg-[#F8FAFC] px-2 py-2"><span class="material-symbols-outlined text-base" aria-hidden="true">hotel</span>Hotels</span>
+                <span class="inline-flex items-center justify-center gap-1 rounded-md bg-[#F8FAFC] px-2 py-2"><span class="material-symbols-outlined text-base" aria-hidden="true">map</span>Tours</span>
+                <span class="inline-flex items-center justify-center gap-1 rounded-md bg-[#F8FAFC] px-2 py-2"><span class="material-symbols-outlined text-base" aria-hidden="true">directions_car</span>Cars</span>
+              </div>
+
+              <div class="grid gap-3 pt-3 xl:grid-cols-[0.92fr_1.08fr]">
+                <div class="space-y-3">
+                  <div class="rounded-md border border-zinc-200 bg-[#F8FAFC] p-4">
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs font-bold text-zinc-500">Revenue</span>
+                      <span class="text-xs font-bold text-[#2563EB]">+18.4%</span>
+                    </div>
+                    <p class="mt-3 text-3xl font-black text-zinc-950">$82,430</p>
+                    <div class="mt-4 flex h-24 items-end gap-2">
+                      <span class="h-9 flex-1 rounded-t bg-blue-200"></span>
+                      <span class="h-14 flex-1 rounded-t bg-blue-300"></span>
+                      <span class="h-11 flex-1 rounded-t bg-[#60A5FA]"></span>
+                      <span class="h-20 flex-1 rounded-t bg-[#2563EB]"></span>
+                      <span class="h-16 flex-1 rounded-t bg-blue-500"></span>
+                      <span class="h-24 flex-1 rounded-t bg-[#60A5FA]"></span>
+                    </div>
+                  </div>
+
+                  <div class="rounded-md border border-zinc-200 bg-white p-4">
+                    <p class="text-xs font-bold uppercase tracking-normal text-zinc-500">Supplier status</p>
+                    <div class="mt-4 space-y-3">
+                      <div class="flex items-center justify-between text-sm">
+                        <span class="font-bold text-zinc-800">Amadeus</span>
+                        <span class="rounded-md bg-blue-50 px-2 py-1 text-xs font-black text-[#2563EB]">Synced</span>
+                      </div>
+                      <div class="flex items-center justify-between text-sm">
+                        <span class="font-bold text-zinc-800">Hotelbeds</span>
+                        <span class="rounded-md bg-blue-50 px-2 py-1 text-xs font-black text-[#2563EB]">Synced</span>
+                      </div>
+                      <div class="flex items-center justify-between text-sm">
+                        <span class="font-bold text-zinc-800">Stripe</span>
+                        <span class="rounded-md bg-[#EFF6FF] px-2 py-1 text-xs font-black text-[#1D4ED8]">Review</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-md border border-zinc-200 bg-white p-4">
+                  <div class="flex items-center justify-between">
+                    <p class="text-sm font-black text-zinc-950">Recent bookings</p>
+                    <button class="rounded-md border border-zinc-200 px-3 py-1 text-xs font-black text-zinc-700">Export</button>
+                  </div>
+                  <div class="mt-4 space-y-3">
+                    <div class="rounded-md bg-[#1E3A8A] p-4 text-white">
+                      <div class="flex items-center justify-between gap-4">
+                        <div>
+                          <p class="text-xs font-semibold text-zinc-300">Flight + Hotel</p>
+                          <p class="mt-1 text-sm font-black">Dubai business trip</p>
+                        </div>
+                        <p class="text-sm font-black text-[#BFDBFE]">$1,860</p>
+                      </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                      <div class="rounded-md border border-zinc-200 p-3">
+                        <p class="text-xs font-bold text-zinc-500">B2B Agents</p>
+                        <p class="mt-2 text-2xl font-black text-zinc-950">126</p>
+                      </div>
+                      <div class="rounded-md border border-zinc-200 p-3">
+                        <p class="text-xs font-bold text-zinc-500">Open Tickets</p>
+                        <p class="mt-2 text-2xl font-black text-zinc-950">19</p>
+                      </div>
+                    </div>
+                    <div class="rounded-md border border-zinc-200 p-3">
+                      <div class="flex items-center justify-between text-xs font-bold text-zinc-500">
+                        <span>Markup rules</span>
+                        <span>8 active</span>
+                      </div>
+                      <div class="mt-3 h-2 rounded-full bg-zinc-100">
+                        <div class="h-2 w-4/5 rounded-full bg-blue-700"></div>
+                      </div>
+                    </div>
+                    <div class="rounded-md border border-zinc-200 p-3">
+                      <div class="flex items-center gap-3">
+                        <span class="grid size-9 place-items-center rounded-md bg-blue-50 text-[#2563EB]"><span class="material-symbols-outlined" aria-hidden="true">api</span></span>
+                        <div>
+                          <p class="text-sm font-black text-zinc-950">32 suppliers connected</p>
+                          <p class="text-xs font-semibold text-zinc-500">Rates refreshed 24 seconds ago</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-b border-blue-100 bg-white">
+        <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+          <div class="grid gap-8 lg:grid-cols-[0.86fr_1.14fr] lg:items-center">
+            <div>
+              <div class="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-2 text-xs font-black uppercase tracking-normal text-[#2563EB]">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">handshake</span>
+                Trusted by travel teams
+              </div>
+              <h2 class="mt-4 max-w-lg text-balanced text-2xl font-extrabold leading-tight text-zinc-950 sm:text-4xl">
+                Operators across agencies, B2B desks, and OTA teams run on PHPTRAVELS.
+              </h2>
+              <p class="mt-4 max-w-xl text-sm leading-7 text-zinc-600 sm:text-base">
+                The platform is used by retail agencies, enterprise travel sellers, and white-label operators that need supplier coverage, faster launches, and tighter operational control.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-3">
+                <span class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-[#F8FAFF] px-3 py-2 text-xs font-semibold text-zinc-700">
+                  <span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">public</span>
+                  35+ active markets
+                </span>
+                <span class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-[#F8FAFF] px-3 py-2 text-xs font-semibold text-zinc-700">
+                  <span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">hub</span>
+                  32+ supplier APIs
+                </span>
+                <span class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-[#F8FAFF] px-3 py-2 text-xs font-semibold text-zinc-700">
+                  <span class="material-symbols-outlined text-base text-[#2563EB]" aria-hidden="true">workspace_premium</span>
+                  99.9% uptime target
+                </span>
+              </div>
+            </div>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <article class="rounded-xl border border-blue-100 bg-[#F8FAFF] p-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p class="text-sm font-extrabold text-zinc-950">Tazkira Travel</p>
+                    <p class="mt-1 text-sm leading-6 text-zinc-600">Retail agency stack with branded checkout and live supplier sync.</p>
+                  </div>
+                  <span class="rounded-full bg-white px-2.5 py-1 text-xs font-bold text-[#2563EB]">Flights</span>
+                </div>
+              </article>
+              <article class="rounded-xl border border-blue-100 bg-[#F8FAFF] p-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p class="text-sm font-extrabold text-zinc-950">Karim Holidays</p>
+                    <p class="mt-1 text-sm leading-6 text-zinc-600">High-volume B2B setup for contracted rates and agent markups.</p>
+                  </div>
+                  <span class="rounded-full bg-white px-2.5 py-1 text-xs font-bold text-[#2563EB]">B2B</span>
+                </div>
+              </article>
+              <article class="rounded-xl border border-blue-100 bg-[#F8FAFF] p-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p class="text-sm font-extrabold text-zinc-950">TravelMate</p>
+                    <p class="mt-1 text-sm leading-6 text-zinc-600">Hybrid OTA workflow with tours, hotels, and payment routing.</p>
+                  </div>
+                  <span class="rounded-full bg-white px-2.5 py-1 text-xs font-bold text-[#2563EB]">Hybrid</span>
+                </div>
+              </article>
+              <article class="rounded-xl border border-blue-100 bg-[#F8FAFF] p-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p class="text-sm font-extrabold text-zinc-950">BookingJordan</p>
+                    <p class="mt-1 text-sm leading-6 text-zinc-600">Regional operator using white-label storefronts for local distribution.</p>
+                  </div>
+                  <span class="rounded-full bg-white px-2.5 py-1 text-xs font-bold text-[#2563EB]">White-label</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="platform" class="bg-[#F8FAFC] py-20 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+            <div>
+              <p class="text-sm font-black uppercase tracking-normal text-[#2563EB]">Enterprise travel technology</p>
+              <h2 class="mt-3 max-w-2xl text-balanced text-3xl font-extrabold leading-tight tracking-normal text-zinc-950 sm:text-5xl">
+                The Complete Travel Booking
+                <span class="inline-flex rounded-xl bg-blue-50 px-2.5 py-1 text-[#1D4ED8]">Software Platform</span>
+              </h2>
+            </div>
+            <p class="max-w-2xl text-balanced text-base leading-8 text-zinc-600">
+              Everything your travel agency needs to compete in today&apos;s digital marketplace, from booking engines to payment processing, all in one powerful platform.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+              <div class="grid size-11 place-items-center rounded-md bg-blue-50 text-[#2563EB]"><span class="material-symbols-outlined" aria-hidden="true">travel_explore</span></div>
+              <h3 class="mt-5 text-lg font-black text-zinc-950">Real-time inventory</h3>
+              <p class="mt-3 text-sm leading-7 text-zinc-600">Live fares, rooms, tours, transfers, and manual inventory from global suppliers.</p>
+              <p class="mt-5 text-xs font-black uppercase tracking-normal text-[#2563EB]">15+ Suppliers Connected</p>
+            </article>
+            <article class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+              <div class="grid size-11 place-items-center rounded-md bg-[#EFF6FF] text-[#1D4ED8]"><span class="material-symbols-outlined" aria-hidden="true">query_stats</span></div>
+              <h3 class="mt-5 text-lg font-black text-zinc-950">Revenue controls</h3>
+              <p class="mt-3 text-sm leading-7 text-zinc-600">Markup rules, invoices, coupons, agent rates, and payment routing in one workflow.</p>
+              <p class="mt-5 text-xs font-black uppercase tracking-normal text-[#1D4ED8]">Smart pricing rules</p>
+            </article>
+            <article class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+              <div class="grid size-11 place-items-center rounded-md bg-blue-50 text-[#2563EB]"><span class="material-symbols-outlined" aria-hidden="true">groups</span></div>
+              <h3 class="mt-5 text-lg font-black text-zinc-950">B2B marketplace</h3>
+              <p class="mt-3 text-sm leading-7 text-zinc-600">Super admin, staff, suppliers, agents, and customers with clear account roles.</p>
+              <p class="mt-5 text-xs font-black uppercase tracking-normal text-[#2563EB]">Multi-account ready</p>
+            </article>
+            <article class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+              <div class="grid size-11 place-items-center rounded-md bg-blue-50 text-[#2563EB]"><span class="material-symbols-outlined" aria-hidden="true">palette</span></div>
+              <h3 class="mt-5 text-lg font-black text-zinc-950">White-label launch</h3>
+              <p class="mt-3 text-sm leading-7 text-zinc-600">Own the source, domain, brand, themes, mobile apps, and deployment stack.</p>
+              <p class="mt-5 text-xs font-black uppercase tracking-normal text-[#2563EB]">Full brand control</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="modules" class="bg-white py-20 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-sm font-black uppercase tracking-normal text-[#2563EB]">Core modules</p>
+            <h2 class="mt-3 max-w-3xl text-balanced text-3xl font-extrabold leading-tight tracking-normal text-zinc-950 sm:text-5xl">
+              Sell every travel product from
+              <span class="inline-flex rounded-xl bg-blue-50 px-2.5 py-1 text-[#1D4ED8]">one clean storefront.</span>
+            </h2>
+            <p class="mt-5 max-w-2xl text-balanced text-base leading-8 text-zinc-600">
+              The interface is structured around what agencies actually sell, with visible proof of supplier coverage, booking states, and operations.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            <article class="group overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-sm">
+              <img
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+                alt="Commercial aircraft wing above clouds"
+              />
+              <div class="p-5">
+                <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">Real-time GDS</p>
+                <h3 class="mt-2 text-xl font-black text-zinc-950">Flights</h3>
+                <p class="mt-3 text-sm leading-7 text-zinc-600">Amadeus, Travelport, Duffel, OTA, and airline supplier connectivity.</p>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-sm">
+              <img
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=900&q=80"
+                alt="Modern hotel lobby"
+              />
+              <div class="p-5">
+                <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">Global inventory</p>
+                <h3 class="mt-2 text-xl font-black text-zinc-950">Hotels</h3>
+                <p class="mt-3 text-sm leading-7 text-zinc-600">Hotelbeds and manual hotel inventory with pricing and availability controls.</p>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-sm">
+              <img
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+                alt="Travel destination landscape"
+              />
+              <div class="p-5">
+                <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">Custom itineraries</p>
+                <h3 class="mt-2 text-xl font-black text-zinc-950">Tours</h3>
+                <p class="mt-3 text-sm leading-7 text-zinc-600">Tour packages, locations, schedules, offers, and itinerary management.</p>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-sm">
+              <img
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
+                alt="Vehicle on a mountain road"
+              />
+              <div class="p-5">
+                <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">Worldwide transfers</p>
+                <h3 class="mt-2 text-xl font-black text-zinc-950">Cars</h3>
+                <p class="mt-3 text-sm leading-7 text-zinc-600">Car rentals, transfers, airport pickup, suppliers, and manual transfer modules.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-[#1E3A8A] py-20 text-white sm:py-24">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
+          <div>
+            <p class="text-sm font-black uppercase tracking-normal text-[#60A5FA]">Frontend experience</p>
+            <h2 class="mt-3 max-w-xl text-balanced text-3xl font-extrabold leading-tight tracking-normal sm:text-5xl">
+              Intuitive
+              <span class="inline-flex rounded-xl bg-white/10 px-2.5 py-1 text-[#BFDBFE]">Frontend Experience</span>
+            </h2>
+            <p class="mt-5 max-w-xl text-balanced text-base leading-8 text-zinc-300">
+              Give customers a smooth booking experience with clear search, fast results, secure payments, and instant confirmations across every device.
+            </p>
+            <div class="mt-8 grid gap-3 sm:grid-cols-3">
+              <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                <p class="flex items-center gap-2 text-3xl font-black text-white"><span class="material-symbols-outlined text-3xl" aria-hidden="true">bolt</span>0.3s</p>
+                <p class="mt-1 text-sm font-semibold text-zinc-400">Target response time</p>
+              </div>
+              <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                <p class="flex items-center gap-2 text-3xl font-black text-white"><span class="material-symbols-outlined text-3xl" aria-hidden="true">support_agent</span>24/7</p>
+                <p class="mt-1 text-sm font-semibold text-zinc-400">Support availability</p>
+              </div>
+              <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                <p class="flex items-center gap-2 text-3xl font-black text-white"><span class="material-symbols-outlined text-3xl" aria-hidden="true">verified_user</span>100%</p>
+                <p class="mt-1 text-sm font-semibold text-zinc-400">White-label control</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-lg border border-white/12 bg-white p-3 text-zinc-950 shadow-sm shadow-black/30">
+            <div class="rounded-md bg-[#F8FAFC] p-4">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">your-travel-agency.com</p>
+                  <h3 class="mt-1 text-lg font-black text-zinc-950">Book your next trip</h3>
+                </div>
+                <span class="rounded-md bg-[#2563EB] px-3 py-1 text-xs font-black text-white">Live</span>
+              </div>
+              <div class="mt-5 grid gap-3 rounded-lg bg-white p-3 shadow-sm sm:grid-cols-3">
+                <div class="block rounded-md border border-zinc-200 px-3 py-2">
+                  <span class="text-xs font-bold text-zinc-500">From</span>
+                  <span class="mt-1 block text-sm font-black text-zinc-950">Karachi</span>
+                </div>
+                <div class="block rounded-md border border-zinc-200 px-3 py-2">
+                  <span class="text-xs font-bold text-zinc-500">To</span>
+                  <span class="mt-1 block text-sm font-black text-zinc-950">Dubai</span>
+                </div>
+                <button class="inline-flex items-center justify-center gap-2 rounded-md bg-[#60A5FA] px-4 py-3 text-sm font-black text-zinc-950">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">search</span>
+                  Search
+                </button>
+              </div>
+
+              <div class="mt-4 grid gap-3">
+                <div class="rounded-md border border-zinc-200 bg-white p-4">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-black text-zinc-950">Emirates nonstop</p>
+                      <p class="mt-1 text-xs font-semibold text-zinc-500">KHI 03:30 -> DXB 04:45</p>
+                    </div>
+                    <div class="text-right">
+                      <p class="text-lg font-black text-zinc-950">$420</p>
+                      <p class="text-xs font-bold text-[#2563EB]">6 seats left</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-md border border-zinc-200 bg-white p-4">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-black text-zinc-950">JW Marriott Marina</p>
+                      <p class="mt-1 text-xs font-semibold text-zinc-500">4 nights, breakfast included</p>
+                    </div>
+                    <div class="text-right">
+                      <p class="text-lg font-black text-zinc-950">$960</p>
+                      <p class="text-xs font-bold text-[#2563EB]">Instant confirmation</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-md border border-zinc-200 bg-white p-4">
+                    <p class="text-xs font-bold text-zinc-500">Payment</p>
+                    <p class="mt-2 text-sm font-black text-zinc-950">Stripe, PayPal, local gateways</p>
+                  </div>
+                  <div class="rounded-md border border-zinc-200 bg-white p-4">
+                    <p class="text-xs font-bold text-zinc-500">Documents</p>
+                    <p class="mt-2 text-sm font-black text-zinc-950">Voucher, invoice, email, SMS</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="integrations" class="bg-[#F8FAFC] py-20 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+            <div>
+              <p class="text-sm font-black uppercase tracking-normal text-[#2563EB]">Integrations</p>
+              <h2 class="mt-3 max-w-3xl text-balanced text-3xl font-extrabold leading-tight tracking-normal text-zinc-950 sm:text-5xl">
+                Supplier APIs, payments, and
+                <span class="inline-flex rounded-xl bg-blue-50 px-2.5 py-1 text-[#1D4ED8]">cloud tools</span>
+                already in the story.
+              </h2>
+              <p class="mt-5 max-w-2xl text-balanced text-base leading-8 text-zinc-600">
+                Agencies can review supplier, payment, and cloud connections quickly before they request a demo or plan implementation.
+              </p>
+            </div>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+                <p class="text-sm font-black text-zinc-950">Amadeus</p>
+                <p class="mt-2 text-sm leading-7 text-zinc-600">GDS flights, schedules, fares, and bookings.</p>
+              </div>
+              <div class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+                <p class="text-sm font-black text-zinc-950">Travelport</p>
+                <p class="mt-2 text-sm leading-7 text-zinc-600">Enterprise flight content and ticketing.</p>
+              </div>
+              <div class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+                <p class="text-sm font-black text-zinc-950">Hotelbeds</p>
+                <p class="mt-2 text-sm leading-7 text-zinc-600">Hotel inventory, rates, and availability.</p>
+              </div>
+              <div class="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm">
+                <p class="text-sm font-black text-zinc-950">Stripe</p>
+                <p class="mt-2 text-sm leading-7 text-zinc-600">Secure cards, payment intents, and settlement.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="deployment" class="bg-white py-20 sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div class="rounded-lg border border-zinc-200 bg-[#F8FAFC] p-4">
+              <div class="grid gap-4 lg:grid-cols-2">
+                <div class="rounded-md bg-white p-5 shadow-sm">
+                  <p class="text-xs font-black uppercase tracking-normal text-[#2563EB]">Admin</p>
+                  <h3 class="mt-2 text-xl font-black text-zinc-950">Control panel</h3>
+                  <ul class="mt-5 space-y-3 text-sm font-semibold text-zinc-700">
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-blue-700"></span> Real-time booking management</li>
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-blue-700"></span> Inventory and pricing controls</li>
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-blue-700"></span> Sales reports and analytics</li>
+                  </ul>
+                </div>
+                <div class="rounded-md bg-white p-5 shadow-sm">
+                  <p class="text-xs font-black uppercase tracking-normal text-[#1D4ED8]">Ownership</p>
+                  <h3 class="mt-2 text-xl font-black text-zinc-950">Open source</h3>
+                  <ul class="mt-5 space-y-3 text-sm font-semibold text-zinc-700">
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-[#60A5FA]"></span> Self-hosted deployment</li>
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-[#60A5FA]"></span> Full source customization</li>
+                    <li class="flex items-center gap-3"><span class="size-2 rounded-full bg-[#60A5FA]"></span> White-label themes and apps</li>
+                  </ul>
+                </div>
+                <div class="rounded-md bg-[#1E3A8A] p-5 text-white shadow-sm lg:col-span-2">
+                  <div class="flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                      <p class="text-xs font-black uppercase tracking-normal text-blue-200">Enterprise security</p>
+                      <h3 class="mt-2 text-xl font-black">Bank-level protection for bookings and payments.</h3>
+                    </div>
+                    <span class="rounded-md bg-white px-3 py-2 text-xs font-black text-zinc-950">PCI-ready payments</span>
+                  </div>
+                  <div class="mt-6 grid gap-3 sm:grid-cols-3">
+                    <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                      <p class="text-2xl font-black">SSL</p>
+                      <p class="mt-1 text-xs font-semibold text-zinc-400">Encrypted traffic</p>
+                    </div>
+                    <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                      <p class="text-2xl font-black">Roles</p>
+                      <p class="mt-1 text-xs font-semibold text-zinc-400">Permission control</p>
+                    </div>
+                    <div class="rounded-md border border-white/12 bg-white/5 p-4">
+                      <p class="text-2xl font-black">Logs</p>
+                      <p class="mt-1 text-xs font-semibold text-zinc-400">Operational audit trail</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-sm font-black uppercase tracking-normal text-[#2563EB]">Self-hosted travel software</p>
+              <h2 class="mt-3 max-w-3xl text-balanced text-3xl font-extrabold leading-tight tracking-normal text-zinc-950 sm:text-5xl">
+                Own the platform instead of
+                <span class="inline-flex rounded-xl bg-blue-50 px-2.5 py-1 text-[#1D4ED8]">renting the channel.</span>
+              </h2>
+              <p class="mt-5 max-w-2xl text-balanced text-base leading-8 text-zinc-600">
+                Agencies can deploy on their own server or cloud, connect payment gateways, customize the codebase, and keep the booking experience under their brand.
+              </p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <span class="rounded-md bg-blue-50 px-3 py-2 text-sm font-black text-[#2563EB]">Open source</span>
+                <span class="rounded-md bg-[#EFF6FF] px-3 py-2 text-sm font-black text-[#1D4ED8]">White-label</span>
+                <span class="rounded-md bg-blue-50 px-3 py-2 text-sm font-black text-blue-800">Self-hosted</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="bg-blue-950 py-20 text-white sm:py-24">
+        <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+          <p class="text-sm font-black uppercase tracking-normal text-[#BFDBFE]">Ready for launch</p>
+          <h2 class="mx-auto mt-3 max-w-3xl text-balanced text-3xl font-extrabold leading-tight tracking-normal sm:text-5xl">
+            Build a travel agency storefront that
+            <span class="inline-flex rounded-xl bg-white/10 px-2.5 py-1 text-[#BFDBFE]">looks credible</span>
+            from the first scroll.
+          </h2>
+          <p class="mx-auto mt-5 max-w-2xl text-base leading-8 text-blue-50">
+            Clear product hierarchy, strong visual proof, clean CTAs, and responsive Tailwind implementation make the platform easier to evaluate.
+          </p>
+          <div class="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+            <a
+              href="https://phptravels.com/demo/"
+              class="rounded-md bg-[#60A5FA] px-5 py-3 text-sm font-black text-zinc-950 transition hover:bg-[#93C5FD] focus:outline-none focus:ring-2 focus:ring-[#93C5FD] focus:ring-offset-2 focus:ring-offset-blue-950"
+            >
+              Open Demo
+            </a>
+            <a
+              href="https://phptravels.com/pricing/"
+              class="rounded-md border border-white/25 px-5 py-3 text-sm font-black text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-blue-950"
+            >
+              View Pricing
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#0F172A] py-12 text-zinc-300">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 md:grid-cols-[1.2fr_0.8fr_0.8fr_0.8fr] lg:px-8">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="grid size-10 place-items-center rounded-md bg-white text-base font-black text-blue-950">PT</span>
+            <div>
+              <p class="font-black text-white">PHPTRAVELS</p>
+              <p class="text-xs font-semibold text-zinc-400">Travel Tech Partner</p>
+            </div>
+          </div>
+          <p class="mt-5 max-w-sm text-sm leading-7 text-zinc-400">
+            Leading travel technology solutions for modern businesses. Build, customize, and scale your travel platform with ease.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-black text-white">Product</h3>
+          <ul class="mt-4 space-y-3 text-sm font-semibold">
+            <li><a class="hover:text-white" href="#platform">Platform</a></li>
+            <li><a class="hover:text-white" href="#modules">Modules</a></li>
+            <li><a class="hover:text-white" href="#integrations">Integrations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-black text-white">Company</h3>
+          <ul class="mt-4 space-y-3 text-sm font-semibold">
+            <li><a class="hover:text-white" href="https://phptravels.com/about-us/">About</a></li>
+            <li><a class="hover:text-white" href="https://phptravels.com/contact-us/">Contact</a></li>
+            <li><a class="hover:text-white" href="https://phptravels.com/jobs/">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-black text-white">Contact</h3>
+          <ul class="mt-4 space-y-3 text-sm font-semibold">
+            <li><a class="hover:text-white" href="mailto:info@phptravels.com">info@phptravels.com</a></li>
+            <li><a class="hover:text-white" href="tel:+923311442244">+92 331 144 2244</a></li>
+            <li><a class="hover:text-white" href="https://phptravels.com/">Official site</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-white/10 px-4 pt-6 text-xs font-semibold text-zinc-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <p>© 2026 PHPTRAVELS. All rights reserved.</p>
+        <div class="flex items-center gap-3 text-zinc-400">
+          <span class="text-white">Syed Adeel Shah</span>
+          <a
+            href="https://www.linkedin.com/in/syed-adeel-shah/"
+            class="inline-flex size-8 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-300 transition hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-white"
+            aria-label="Syed Adeel Shah on LinkedIn"
+            rel="noreferrer"
+          >
+            <svg class="size-4" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.94 8.5A1.56 1.56 0 1 0 6.94 5.38a1.56 1.56 0 0 0 0 3.12ZM5.56 18.44h2.77V9.56H5.56v8.88ZM9.98 9.56v8.88h2.76v-4.4c0-1.16.22-2.3 1.66-2.3 1.42 0 1.44 1.33 1.44 2.38v4.32h2.77v-4.88c0-2.4-.52-4.24-3.32-4.24-1.35 0-2.26.75-2.63 1.44h-.04v-1.2H9.98Z" />
+            </svg>
+          </a>
+          <a
+            href="https://github.com/maybeadeel"
+            class="inline-flex size-8 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-300 transition hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-white"
+            aria-label="Syed Adeel Shah on GitHub"
+            rel="noreferrer"
+          >
+            <svg class="size-4" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.43 7.88 10.96.58.1.79-.25.79-.56 0-.28-.01-1.2-.02-2.18-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.71.08-.71 1.15.08 1.75 1.19 1.75 1.19 1.02 1.76 2.68 1.25 3.34.95.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.29-5.23-5.72 0-1.26.45-2.3 1.18-3.11-.12-.29-.51-1.47.11-3.06 0 0 .96-.31 3.14 1.19A10.86 10.86 0 0 1 12 6.02c.98 0 1.97.13 2.89.38 2.18-1.5 3.14-1.19 3.14-1.19.62 1.59.23 2.77.11 3.06.73.81 1.18 1.85 1.18 3.11 0 4.44-2.68 5.42-5.24 5.71.41.36.78 1.08.78 2.18 0 1.58-.01 2.85-.01 3.24 0 .31.21.67.8.56 4.57-1.53 7.86-5.86 7.86-10.95C23.5 5.67 18.35.5 12 .5Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
